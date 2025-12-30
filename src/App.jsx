@@ -3,7 +3,9 @@ import Landing from './components/Landing'
 import Navbar from './components/Navbar'
 import ProductGrid from './components/ProductGrid'
 import CartPage from './components/CartPage'
+import AboutUs from './components/AboutUs'
 import { plantCatalog } from './data/plants'
+import './App.css'
 
 function App() {
   const [page, setPage] = useState('landing')
@@ -13,6 +15,7 @@ function App() {
       <Navbar currentPage={page} onNavigate={setPage} />
       <main className="mx-auto flex max-w-6xl flex-col gap-10 px-4 py-10">
         {page === 'landing' && <Landing onGetStarted={() => setPage('products')} />}
+        {page === 'about' && <AboutUs onShop={() => setPage('products')} />}
         {page === 'products' && (
           <ProductGrid plants={plantCatalog} onNavigateToCart={() => setPage('cart')} />
         )}

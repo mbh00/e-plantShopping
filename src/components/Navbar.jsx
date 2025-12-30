@@ -3,6 +3,7 @@ import { selectCartCount } from '../store/cartSlice'
 
 const navLinks = [
   { id: 'landing', label: 'Landing' },
+  { id: 'about', label: 'About' },
   { id: 'products', label: 'Plants' },
   { id: 'cart', label: 'Cart' },
 ]
